@@ -1,0 +1,4 @@
+data/*.npy
+LATEX STUFF/
+ANNOTATION STUFF/
+outputs/
